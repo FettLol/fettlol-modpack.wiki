@@ -1,0 +1,3 @@
+# Welcome to the fettlol-modpack wiki!
+
+We've not started work on this Wiki yet, but will begin to do so very soon! The ambition is that it will contain information about the modpack and how to use the various features. The first page to be written, however, will be all about the Core Philosophy of this modpack - why did we create it, what are we hoping to achieve with it, and what kinds of things can we expect from it?
